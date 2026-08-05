@@ -1,0 +1,41 @@
+/* --- CONFIGURAÇÕES GLOBAIS DE ESTILO --- */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0d1117 !important;
+    color: #c9d1d9 !important;
+}
+
+/* Efeito suave para links do menu */
+.navbar-nav .nav-link {
+    transition: color 0.2s ease-in-out;
+}
+
+.navbar-nav .nav-link:hover, 
+.navbar-nav .nav-link.active {
+    color: #38bdf8 !important;
+}
+
+/* Personalização de Cards para estilo moderno "Tech Escuro" */
+.card {
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8 !important;
+}
+
+/* Hero section estilizada */
+.hero-section {
+    background: radial-gradient(circle at center, rgba(56, 189, 248, 0.08) 0%, rgba(13, 17, 23, 1) 70%);
+}
+/* Efeito de hover nos blocos de empresas parceiras */
+.row-cols-2 .col div {
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.row-cols-2 .col div:hover {
+    transform: translateY(-3px);
+    border-color: #38bdf8 !important;
+    background-color: rgba(56, 189, 248, 0.05) !important;
+}
